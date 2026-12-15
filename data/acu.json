@@ -19,6 +19,12 @@
             "link": "https://www.youtube.com/watch?v=bhVSHNVGKrE",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "naufaliumGD",
+            "link": "https://www.youtube.com/shorts/H-eklgPgzWo",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
