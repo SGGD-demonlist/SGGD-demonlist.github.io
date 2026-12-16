@@ -1,0 +1,18 @@
+{
+    "id": 59899374,
+    "name": "Prismatic Haze",
+    "author": "Cirtrax",
+    "creators": ["Cirtrax", "Gizbro"],
+    "verifier": "ProbablyaVesperian",
+    "verification": "https://www.youtube.com/watch?v=q8uhtqc3DDk",
+    "percentToQualify": 100,
+    "password": "Free to copy",
+    "records": [
+        {
+            "user": "whenthebuldak",
+            "link": "https://youtube.com",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
