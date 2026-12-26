@@ -7,5 +7,12 @@
     "verification": "https://www.youtube.com/watch?v=ut7FmmFF_aU",
     "percentToQualify": 100,
     "password": "Free to copy",
-    "records": []
+    "records": [
+        {
+            "user": "whenthebuldak",
+            "link": "https://www.youtube.com/watch?v=Ssya9yagplk",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
 }
